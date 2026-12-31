@@ -1,0 +1,51 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'work\candidate.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : ASTRA | 天文摄影暗房
+    encoder         : Lavf63.1.102
+    comment         : Photography: Nocturne https://nocturneastro.com/sample-data.html CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | ASTRA processing, stacking and crops. ESA Gaia / DPAC. Music: original instrumental score generated with OpenAI Sound.
+  Duration: 00:01:04.00, start: 0.000000, bitrate: 5535 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 5260 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 266 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+  Stream #0:1 -> #0:1 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    title           : ASTRA | 天文摄影暗房
+    comment         : Photography: Nocturne https://nocturneastro.com/sample-data.html CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ | ASTRA processing, stacking and crops. ESA Gaia / DPAC. Music: original instrumental score generated with OpenAI Sound.
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      handler_name    : VideoHandler
+  Stream #0:1(und): Audio: pcm_s16le, 192000 Hz, stereo, s16, 6144 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_loudnorm_0 @ 0000026c3d4b34c0] 
+{
+	"input_i" : "-16.02",
+	"input_tp" : "-6.38",
+	"input_lra" : "2.10",
+	"input_thresh" : "-26.54",
+	"output_i" : "-15.74",
+	"output_tp" : "-3.68",
+	"output_lra" : "2.30",
+	"output_thresh" : "-26.07",
+	"normalization_type" : "dynamic",
+	"target_offset" : "-0.26"
+}
+[out#0/null @ 0000026c3b761d80] video:795KiB audio:48000KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 1920 fps=878 q=-0.0 Lsize=N/A time=00:01:04.00 bitrate=N/A speed=29.3x elapsed=0:00:02.18    

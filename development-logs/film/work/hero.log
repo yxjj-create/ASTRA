@@ -1,0 +1,401 @@
+local 12082
+select
+unmark
+mark
+optic
+fit
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+2
+精修配方库 (0 自建 · 6 内置)
+适度降低降噪保留细节
+依据 ▸
+应用
+MTF 0.45 · BP 2%
+中间调拉伸 (MTF)
+0.45
+暗部黑场裁切
+2.00%
+高光与星芯保护
+80%
+背景梯度扣除
+100%
+将非线性拉伸写入最终成片
+已是最新保存版本
+导出
+24%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-tone', 'expert-playground', 'expert-recipes-drawer', 'recipes-toggle-btn', 'tone-curve-widget', 'commit-real-version-btn']
+nebula
+zoom
+edit
+first
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+后端 32-bit 真实试算
+256×256 · 4119.1ms
+对照原图
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+2
+亮度降噪
+97%
+局部 ROI 实时试算
+4119.1ms
+在画布局部框内实时预览反卷积与降噪效果，可拖动选框定位典型星点。
+试算区域
+256px
+384px
+512px
+对照原图
+居中
+后端 32-bit 真实试算
+从线性堆栈按正式显影参数重算选区。调整星云恢复、降噪或反卷积可查看效果。
+降噪模式
+经典降噪
+多尺度小波
+AstraClean 神经网络去噪
+实验预览 · 不导出
+关闭
+10% 保守
+15% 增强
+仅作用于非拉伸/屏幕拉伸视图（如线性母片、原堆栈或原始帧），不影响正式导出。
+切至原堆栈预览
+AI 三件套精修 (L4 GPU)
+DirectML 16-bit TIFF
+AstraClean Pro 降噪
+AstraStarless 去星
+AstraDeconv 反卷积
+SPCC 测光校色
+星云复原与细丝恢复
+星云复原强度
+0.86
+弥散信号提亮
+0.00
+星云恢复策略
+方向性恢复 (Directional)
+星云结构对比度
+0.28
+局部星点反卷积
+启用星点反卷积（默认关闭）
+星点分层重组
+启用星点与星云分离
+恢复基础默认
+已是最新保存版本
+导出
+201%
+899.5, 3123.5 · R83 G68 B65
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'detail-roi-canvas-frame', 'detail-roi-drag-handle', 'detail-roi-canvas-compare-btn', 'detail-roi-canvas-close-btn', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-detail', 'detail-roi-card', 'detail-roi-toggle', 'detail-roi-size-256', 'detail-roi-size-384', 'detail-roi-size-512', 'detail-roi-compare-btn', 'm4-denoise-classic', 'm4-denoise-multiscale', 'm4-astraclean-section', 'm4-astraclean-0', 'm4-astraclean-10', 'm4-astraclean-15', 'm4-astraclean-view-master-btn', 'm4-ai-studio-section', 'm4-ai-run-clean', 'm4-ai-run-starless', 'm4-ai-run-deconv', 'm4-ai-run-spcc', 'm4-deconv-toggle', 'm4-starlayers-toggle', 'commit-real-version-btn']
+handle {'x': 557.2999877929688, 'y': 224.3000030517578, 'width': 374.734375, 'height': 28}
+last
+orig
+adjusted
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+后端 32-bit 真实试算
+256×256 · 407ms
+对照原图
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+2
+亮度降噪
+76%
+局部 ROI 实时试算
+407ms
+在画布局部框内实时预览反卷积与降噪效果，可拖动选框定位典型星点。
+试算区域
+256px
+384px
+512px
+对照原图
+居中
+后端 32-bit 真实试算
+从线性堆栈按正式显影参数重算选区。调整星云恢复、降噪或反卷积可查看效果。
+降噪模式
+经典降噪
+多尺度小波
+AstraClean 神经网络去噪
+实验预览 · 不导出
+关闭
+10% 保守
+15% 增强
+仅作用于非拉伸/屏幕拉伸视图（如线性母片、原堆栈或原始帧），不影响正式导出。
+切至原堆栈预览
+AI 三件套精修 (L4 GPU)
+DirectML 16-bit TIFF
+AstraClean Pro 降噪
+AstraStarless 去星
+AstraDeconv 反卷积
+SPCC 测光校色
+星云复原与细丝恢复
+星云复原强度
+0.86
+弥散信号提亮
+0.00
+星云恢复策略
+方向性恢复 (Directional)
+星云结构对比度
+0.28
+局部星点反卷积
+启用星点反卷积（默认关闭）
+星点分层重组
+启用星点与星云分离
+恢复基础默认
+应用并保存新版本
+放弃草稿
+201%
+1271.5, 3161.5 · R33 G33 B31
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'detail-roi-canvas-frame', 'detail-roi-drag-handle', 'detail-roi-canvas-compare-btn', 'detail-roi-canvas-close-btn', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-detail', 'detail-roi-card', 'detail-roi-toggle', 'detail-roi-size-256', 'detail-roi-size-384', 'detail-roi-size-512', 'detail-roi-compare-btn', 'm4-denoise-classic', 'm4-denoise-multiscale', 'm4-astraclean-section', 'm4-astraclean-0', 'm4-astraclean-10', 'm4-astraclean-15', 'm4-astraclean-view-master-btn', 'm4-ai-studio-section', 'm4-ai-run-clean', 'm4-ai-run-starless', 'm4-ai-run-deconv', 'm4-ai-run-spcc', 'm4-deconv-toggle', 'm4-starlayers-toggle', 'commit-real-version-btn', 'discard-draft-btn']
+after
+versions
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+2
+一键成图 · 星云强化
+规则建议
+详情
+对比 A
+回退至此版本
+手动参数调整
+手动
+详情
+当前版本
+已是最新保存版本
+导出
+201%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-history', 'compare-a-f7430b94336948f9afe918d033dd3fec', 'commit-real-version-btn']
+split
+export
+png
+shared
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+双产物导出与报告
+社交分享图导出 (8-bit sRGB)
+sRGB · 8-bit
+输出格式
+JPEG
+PNG
+最大长边
+2048 px
+文件名（可选）
+导出 8-bit 分享图
+本次会话已导出分享图 (1)
+ASTRA.png
+1152×2048 · 3.3 MB
+打开所在位置
+已自动保存的专业母片与成片
+32 位线性 FITS 母片
+FITS · 189.8 MB
+打开所在位置
+16 位 sRGB TIFF 成片
+TIFF · 47.5 MB
+打开所在位置
+路径与校验码
+项目质量与可追溯报告
+展开质量报告
+导出 JSON
+导出 HTML
+201%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'web-export-panel', 'web-export-fmt-jpeg', 'web-export-fmt-png', 'web-export-basename-input', 'run-web-export-btn', 'web-export-receipts', 'toggle-real-report-btn']
+report

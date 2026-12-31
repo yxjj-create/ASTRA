@@ -1,0 +1,865 @@
+local 11293
+launch
+inspect
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+Blink 闪烁
+按文件名
+胶片
+列表
+亮场
+Light_40.fit
+亮场
+Light_42.fit
+亮场
+Light_44.fit
+亮场
+Light_46.fit
+亮场
+Light_48.fit
+亮场
+Light_50.fit
+亮场
+Light_52.fit
+亮场
+Light_54.fit
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+素材与质检
+8 帧
+8 / 8 亮场
+2 分 40 秒
+暗场 0 · 平场 0 · 偏置 0
+AstraSelect · 智能选片
+每组至少 5 张同规格亮场。只评估中心 256 px 星区，分数越高越可能有缺陷。
+分析亮场质量 (8)
+追加导入素材
+当前帧
+Light_40.fit
+参与堆栈
+设为参考
+排除参与
+FWHM / 偏心率
+—
+质量分 / 星点数
+—
+曝光 / ISO
+20s · ISO —
+机型 / 尺寸
+2160×3840
+分组与覆写备注 (亮场)
+显示拉伸 (STF)
+仅屏幕拉伸
+星点检测
+182 · 2.8px
+前往校准与堆栈 (8/8)
+15%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+导入完成：共 8 帧（亮 8 · 暗 0 · 平 0 · 偏 0）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'blink-toggle-btn', 'inspector-resizer']
+analysing
+analysis
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+Blink 闪烁
+按综合质量
+胶片
+列表
+亮场
+Light_50.fit
+70
+亮场
+Light_46.fit
+69
+亮场
+Light_40.fit
+68
+亮场
+Light_42.fit
+67
+亮场
+Light_54.fit
+66
+亮场
+Light_44.fit
+亮场
+Light_48.fit
+亮场
+Light_52.fit
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+素材与质检
+8 帧
+8 / 8 亮场
+2 分 40 秒
+暗场 0 · 平场 0 · 偏置 0
+Ref: Light_50.fit
+AstraSelect · 智能选片
+每组至少 5 张同规格亮场。只评估中心 256 px 星区，分数越高越可能有缺陷。
+分析亮场质量 (8)
+追加导入素材
+当前帧
+Light_40.fit
+参与堆栈
+设为参考
+排除参与
+FWHM / 偏心率
+2.72px · 0.62
+质量分 / 星点数
+68 · 131
+曝光 / ISO
+20s · ISO —
+机型 / 尺寸
+2160×3840
+分组与覆写备注 (亮场)
+显示拉伸 (STF)
+仅屏幕拉伸
+星点检测
+182 · 2.8px
+前往校准与堆栈 (8/8)
+15%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+质量分析完成：入选 8/8 亮场（160s）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'blink-toggle-btn', 'inspector-resizer']
+starsoff
+stars
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+Blink 闪烁
+按综合质量
+胶片
+列表
+亮场
+Light_50.fit
+70
+亮场
+Light_46.fit
+69
+亮场
+Light_40.fit
+68
+亮场
+Light_42.fit
+67
+亮场
+Light_54.fit
+66
+亮场
+Light_44.fit
+亮场
+Light_48.fit
+亮场
+Light_52.fit
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+素材与质检
+8 帧
+8 / 8 亮场
+2 分 40 秒
+暗场 0 · 平场 0 · 偏置 0
+Ref: Light_50.fit
+AstraSelect · 智能选片
+每组至少 5 张同规格亮场。只评估中心 256 px 星区，分数越高越可能有缺陷。
+分析亮场质量 (8)
+追加导入素材
+当前帧
+Light_40.fit
+参与堆栈
+设为参考
+排除参与
+FWHM / 偏心率
+2.72px · 0.62
+质量分 / 星点数
+68 · 131
+曝光 / ISO
+20s · ISO —
+机型 / 尺寸
+2160×3840
+分组与覆写备注 (亮场)
+显示拉伸 (STF)
+仅屏幕拉伸
+星点检测
+182 · 2.8px
+前往校准与堆栈 (8/8)
+21%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'blink-toggle-btn', 'inspector-resizer']
+loupe
+plan
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+一键处理
+一键处理
+分步控制
+处理预设
+均衡
+星云强化
+细丝恢复
+校准模式
+标准匹配
+仅亮场
+仅亮场（跳过校准）
+仅亮场模式会跳过偏置、暗场和平场校正，生成 uncalibrated_light（CALMODE=LIGHTS_ONLY），不可视为校准成功。
+亮场 8 帧 (2 分 40 秒) · 暗 0 · 平 0 · 偏 0
+输出目录与缓存空间
+2.1 GB / 176.1 GB
+✓ 亮场质检
+▶ 帧校准
+▶ 星点配准
+▶ 堆栈合成
+▶ 后期精修
+请确认提示项 (0/4)
+确认以上全部提醒
+相机元数据不完整，请核对拍摄条件
+饱和上限未知，不统计饱和像素
+仅亮场模式跳过偏置、暗场与平场校正（输出 uncalibrated_light，不视为校准成功）
+像素物理单位未知
+开始一键处理（8 帧）
+21%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'm5-preset-balanced', 'm5-preset-nebula', 'm5-preset-ridge', 'ack-all-pipeline-warnings-btn', 'run-one-click-pipeline-btn']
+prepared
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+一键处理
+一键处理
+分步控制
+处理预设
+均衡
+星云强化
+细丝恢复
+校准模式
+标准匹配
+仅亮场
+仅亮场（跳过校准）
+仅亮场模式会跳过偏置、暗场和平场校正，生成 uncalibrated_light（CALMODE=LIGHTS_ONLY），不可视为校准成功。
+亮场 8 帧 (2 分 40 秒) · 暗 0 · 平 0 · 偏 0
+输出目录与缓存空间
+2.1 GB / 176.1 GB
+✓ 亮场质检
+▶ 帧校准
+▶ 星点配准
+▶ 堆栈合成
+▶ 后期精修
+请确认提示项 (4/4)
+✓ 已确认
+相机元数据不完整，请核对拍摄条件
+饱和上限未知，不统计饱和像素
+仅亮场模式跳过偏置、暗场与平场校正（输出 uncalibrated_light，不视为校准成功）
+像素物理单位未知
+开始一键处理（8 帧）
+21%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'm5-preset-balanced', 'm5-preset-nebula', 'm5-preset-ridge', 'run-one-click-pipeline-btn']
+ready
+progress0
+progress2
+progress6
+progress12
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+一键处理
+一键处理
+分步控制
+堆栈合成
+54%
+进度按预设阶段权重推进，不推算剩余秒数
+暂停
+取消任务
+处理预设
+均衡
+星云强化
+细丝恢复
+校准模式
+标准匹配
+仅亮场
+仅亮场（跳过校准）
+仅亮场模式会跳过偏置、暗场和平场校正，生成 uncalibrated_light（CALMODE=LIGHTS_ONLY），不可视为校准成功。
+亮场 8 帧 (2 分 40 秒) · 暗 0 · 平 0 · 偏 0
+输出目录与缓存空间
+2.1 GB / 176.1 GB
+✓ 亮场质检
+▶ 帧校准
+▶ 星点配准
+▶ 堆栈合成
+▶ 后期精修
+请确认提示项 (4/4)
+相机元数据不完整，请核对拍摄条件
+饱和上限未知，不统计饱和像素
+仅亮场模式跳过偏置、暗场与平场校正（输出 uncalibrated_light，不视为校准成功）
+像素物理单位未知
+开始一键处理（8 帧）
+21%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'm5-preset-balanced', 'm5-preset-nebula', 'm5-preset-ridge', 'run-one-click-pipeline-btn']
+progress22
+progress35
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+一键处理
+一键处理
+分步控制
+堆栈合成
+67%
+进度按预设阶段权重推进，不推算剩余秒数
+暂停
+取消任务
+处理预设
+均衡
+星云强化
+细丝恢复
+校准模式
+标准匹配
+仅亮场
+仅亮场（跳过校准）
+仅亮场模式会跳过偏置、暗场和平场校正，生成 uncalibrated_light（CALMODE=LIGHTS_ONLY），不可视为校准成功。
+亮场 8 帧 (2 分 40 秒) · 暗 0 · 平 0 · 偏 0
+输出目录与缓存空间
+2.1 GB / 176.1 GB
+✓ 亮场质检
+▶ 帧校准
+▶ 星点配准
+▶ 堆栈合成
+▶ 后期精修
+请确认提示项 (4/4)
+相机元数据不完整，请核对拍摄条件
+饱和上限未知，不统计饱和像素
+仅亮场模式跳过偏置、暗场与平场校正（输出 uncalibrated_light，不视为校准成功）
+像素物理单位未知
+开始一键处理（8 帧）
+21%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'm5-preset-balanced', 'm5-preset-nebula', 'm5-preset-ridge', 'run-one-click-pipeline-btn']
+progress65
+complete
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+一键处理
+一键处理
+分步控制
+一键成图就绪
+已合成 8 帧亮场
+成片
+线性母片
+原堆栈
+进入结果精修
+报告
+流水线运行提醒 (5)
+• 相机元数据不完整，请核对拍摄条件
+• incomplete_star_measurements
+• 饱和上限未知，不统计饱和像素
+• 仅亮场模式跳过偏置、暗场与平场校正（输出 uncalibrated_light，不视为校准成功）
+• 像素物理单位未知
+逐帧入栈审计 (8/8)
+调整参数并重新处理
+18%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+一键处理完成（入栈 8 帧，已生成母片、成片与质量报告）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'm5-pipeline-ready-card', 'm5-goto-refine-btn', 'm5-rerun-toggle']
+tone
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+1
+精修配方库 (0 自建 · 6 内置)
+适度降低降噪保留细节
+依据 ▸
+应用
+MTF 0.45 · BP 2%
+中间调拉伸 (MTF)
+0.45
+暗部黑场裁切
+2.00%
+高光与星芯保护
+80%
+背景梯度扣除
+100%
+将非线性拉伸写入最终成片
+已是最新保存版本
+导出
+18%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+一键处理完成（入栈 8 帧，已生成母片、成片与质量报告）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-tone', 'expert-playground', 'expert-recipes-drawer', 'recipes-toggle-btn', 'tone-curve-widget', 'commit-real-version-btn']
+detail
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+1
+亮度降噪
+86%
+局部 ROI 实时试算
+在画布局部框内实时预览反卷积与降噪效果，可拖动选框定位典型星点。
+降噪模式
+经典降噪
+多尺度小波
+AstraClean 神经网络去噪
+实验预览 · 不导出
+关闭
+10% 保守
+15% 增强
+仅作用于非拉伸/屏幕拉伸视图（如线性母片、原堆栈或原始帧），不影响正式导出。
+切至原堆栈预览
+AI 三件套精修 (L4 GPU)
+DirectML 16-bit TIFF
+AstraClean Pro 降噪
+AstraStarless 去星
+AstraDeconv 反卷积
+SPCC 测光校色
+星云复原与细丝恢复
+星云复原强度
+0.86
+弥散信号提亮
+0.00
+星云恢复策略
+方向性恢复 (Directional)
+星云结构对比度
+0.28
+局部星点反卷积
+启用星点反卷积（默认关闭）
+星点分层重组
+启用星点与星云分离
+恢复基础默认
+已是最新保存版本
+导出
+18%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-detail', 'detail-roi-card', 'detail-roi-toggle', 'm4-denoise-classic', 'm4-denoise-multiscale', 'm4-astraclean-section', 'm4-astraclean-0', 'm4-astraclean-10', 'm4-astraclean-15', 'm4-astraclean-view-master-btn', 'm4-ai-studio-section', 'm4-ai-run-clean', 'm4-ai-run-starless', 'm4-ai-run-deconv', 'm4-ai-run-spcc', 'm4-deconv-toggle', 'm4-starlayers-toggle', 'commit-real-version-btn']
+roi
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+后端 32-bit 真实试算
+256×256 · 4785.7ms
+对照原图
+成片 · final.tif · 2160×3840
+已应用拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+回到原帧
+直方图
+已应用精修
+暗部
+中间调
+高光
+全图 · 32-bit
+对数
+截黑 0.00% · 高光饱和 0.00%
+成片
+线性母片
+原堆栈
+光影
+色彩
+细节
+构图
+历史
+1
+亮度降噪
+86%
+局部 ROI 实时试算
+4785.7ms
+在画布局部框内实时预览反卷积与降噪效果，可拖动选框定位典型星点。
+试算区域
+256px
+384px
+512px
+对照原图
+居中
+后端 32-bit 真实试算
+从线性堆栈按正式显影参数重算选区。调整星云恢复、降噪或反卷积可查看效果。
+降噪模式
+经典降噪
+多尺度小波
+AstraClean 神经网络去噪
+实验预览 · 不导出
+关闭
+10% 保守
+15% 增强
+仅作用于非拉伸/屏幕拉伸视图（如线性母片、原堆栈或原始帧），不影响正式导出。
+切至原堆栈预览
+AI 三件套精修 (L4 GPU)
+DirectML 16-bit TIFF
+AstraClean Pro 降噪
+AstraStarless 去星
+AstraDeconv 反卷积
+SPCC 测光校色
+星云复原与细丝恢复
+星云复原强度
+0.86
+弥散信号提亮
+0.00
+星云恢复策略
+方向性恢复 (Directional)
+星云结构对比度
+0.28
+局部星点反卷积
+启用星点反卷积（默认关闭）
+星点分层重组
+启用星点与星云分离
+恢复基础默认
+已是最新保存版本
+导出
+18%
+—, —
+已应用拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-undo-btn', 'topbar-redo-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-crop', 'rail-tool-bgmask', 'rail-tool-starpick', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'detail-roi-canvas-frame', 'detail-roi-drag-handle', 'detail-roi-canvas-compare-btn', 'detail-roi-canvas-close-btn', 'inspector-resizer', 'view-real-developed-btn', 'view-real-linear-btn', 'view-real-master-btn', 'dev-tab-tone', 'dev-tab-color', 'dev-tab-detail', 'dev-tab-crop', 'dev-tab-history', 'dev-pane-detail', 'detail-roi-card', 'detail-roi-toggle', 'detail-roi-size-256', 'detail-roi-size-384', 'detail-roi-size-512', 'detail-roi-compare-btn', 'm4-denoise-classic', 'm4-denoise-multiscale', 'm4-astraclean-section', 'm4-astraclean-0', 'm4-astraclean-10', 'm4-astraclean-15', 'm4-astraclean-view-master-btn', 'm4-ai-studio-section', 'm4-ai-run-clean', 'm4-ai-run-starless', 'm4-ai-run-deconv', 'm4-ai-run-spcc', 'm4-deconv-toggle', 'm4-starlayers-toggle', 'commit-real-version-btn']

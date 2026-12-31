@@ -1,0 +1,350 @@
+local 2072
+launch
+inspect
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+Blink 闪烁
+按文件名
+胶片
+列表
+亮场
+Light_40.fit
+亮场
+Light_42.fit
+亮场
+Light_44.fit
+亮场
+Light_46.fit
+亮场
+Light_48.fit
+亮场
+Light_50.fit
+亮场
+Light_52.fit
+亮场
+Light_54.fit
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+素材与质检
+8 帧
+8 / 8 亮场
+2 分 40 秒
+暗场 0 · 平场 0 · 偏置 0
+AstraSelect · 智能选片
+每组至少 5 张同规格亮场。只评估中心 256 px 星区，分数越高越可能有缺陷。
+分析亮场质量 (8)
+追加导入素材
+当前帧
+Light_40.fit
+参与堆栈
+设为参考
+排除参与
+FWHM / 偏心率
+—
+质量分 / 星点数
+—
+曝光 / ISO
+20s · ISO —
+机型 / 尺寸
+2160×3840
+分组与覆写备注 (亮场)
+显示拉伸 (STF)
+仅屏幕拉伸
+星点检测
+182 · 2.8px
+前往校准与堆栈 (8/8)
+15%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+导入完成：共 8 帧（亮 8 · 暗 0 · 平 0 · 偏 0）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'blink-toggle-btn', 'inspector-resizer']
+analysing
+analysis
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+Blink 闪烁
+按综合质量
+胶片
+列表
+亮场
+Light_50.fit
+70
+亮场
+Light_46.fit
+69
+亮场
+Light_40.fit
+68
+亮场
+Light_42.fit
+67
+亮场
+Light_54.fit
+66
+亮场
+Light_44.fit
+亮场
+Light_48.fit
+亮场
+Light_52.fit
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+素材与质检
+8 帧
+8 / 8 亮场
+2 分 40 秒
+暗场 0 · 平场 0 · 偏置 0
+Ref: Light_50.fit
+AstraSelect · 智能选片
+每组至少 5 张同规格亮场。只评估中心 256 px 星区，分数越高越可能有缺陷。
+分析亮场质量 (8)
+追加导入素材
+当前帧
+Light_40.fit
+参与堆栈
+设为参考
+排除参与
+FWHM / 偏心率
+2.72px · 0.62
+质量分 / 星点数
+68 · 131
+曝光 / ISO
+20s · ISO —
+机型 / 尺寸
+2160×3840
+分组与覆写备注 (亮场)
+显示拉伸 (STF)
+仅屏幕拉伸
+星点检测
+182 · 2.8px
+前往校准与堆栈 (8/8)
+15%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+质量分析完成：入选 8/8 亮场（160s）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'blink-toggle-btn', 'inspector-resizer']
+stars
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+Blink 闪烁
+按综合质量
+胶片
+列表
+亮场
+Light_50.fit
+70
+亮场
+Light_46.fit
+69
+亮场
+Light_40.fit
+68
+亮场
+Light_42.fit
+67
+亮场
+Light_54.fit
+66
+亮场
+Light_44.fit
+亮场
+Light_48.fit
+亮场
+Light_52.fit
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+素材与质检
+8 帧
+8 / 8 亮场
+2 分 40 秒
+暗场 0 · 平场 0 · 偏置 0
+Ref: Light_50.fit
+AstraSelect · 智能选片
+每组至少 5 张同规格亮场。只评估中心 256 px 星区，分数越高越可能有缺陷。
+分析亮场质量 (8)
+追加导入素材
+当前帧
+Light_40.fit
+参与堆栈
+设为参考
+排除参与
+FWHM / 偏心率
+2.72px · 0.62
+质量分 / 星点数
+68 · 131
+曝光 / ISO
+20s · ISO —
+机型 / 尺寸
+2160×3840
+分组与覆写备注 (亮场)
+显示拉伸 (STF)
+仅屏幕拉伸
+星点检测
+182 · 2.8px
+前往校准与堆栈 (8/8)
+15%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+质量分析完成：入选 8/8 亮场（160s）
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'blink-toggle-btn', 'inspector-resizer']
+plan
+跳至主画布
+ASTRA
+返回
+主界面
+M16 + M17
+本地引擎
+素材
+堆栈
+精修
+导出
+天体模式
+标准
+设置
+EN
+快捷键
+Light_40.fit · 2160×3840
+仅屏幕拉伸
+适应
+100%
+全部 8
+亮场 8
+暗场 0
+平场 0
+偏置 0
+已排除
+直方图
+屏幕拉伸预览
+暗部
+中间调
+高光
+全图 · 16-bit
+对数
+截黑 0.36% · 高光饱和 0.00%
+一键处理
+一键处理
+分步控制
+处理预设
+均衡
+星云强化
+细丝恢复
+校准模式
+标准匹配
+仅亮场
+亮场 8 帧 (2 分 40 秒) · 暗 0 · 平 0 · 偏 0
+输出目录与缓存空间
+2.5 GB / 176.1 GB
+✓ 亮场质检
+▶ 帧校准
+▶ 星点配准
+▶ 堆栈合成
+▶ 后期精修
+需先修正以下问题
+• missing_dark
+前往素材页检查
+• missing_flat
+前往素材页检查
+• missing_flat_offset
+前往素材页检查
+请确认提示项 (0/4)
+确认以上全部提醒
+相机元数据不完整，请核对拍摄条件
+饱和上限未知，不统计饱和像素
+像素物理单位未知
+请确认 FITS 头中 GAIN 单位为 e⁻/DN
+存在阻断项，暂不可开始
+18%
+—, —
+仅屏幕拉伸
+本地引擎 · RTX 5070
+['topbar-back-btn', 'topbar-home-btn', 'topbar-sky-studio-btn', 'expert-mode-toggle', 'topbar-settings-btn', 'rail-tool-hand', 'rail-tool-roi', 'rail-toggle-stars', 'rail-toggle-split', 'rail-toggle-focus', 'inspector-resizer', 'm5-preset-balanced', 'm5-preset-nebula', 'm5-preset-ridge', 'ack-all-pipeline-warnings-btn', 'run-one-click-pipeline-btn']

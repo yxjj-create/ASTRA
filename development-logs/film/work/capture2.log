@@ -1,0 +1,14 @@
+local 13845
+Traceback (most recent call last):
+  File "[WORKSPACE]\ASTRA-Film\src\capture.py", line 44, in <module>
+    web=ThreadingHTTPServer(('127.0.0.1',5173),Static)
+  File "[USER_HOME]\AppData\Local\Python\pythoncore-3.14-64\Lib\socketserver.py", line 457, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "[USER_HOME]\AppData\Local\Python\pythoncore-3.14-64\Lib\http\server.py", line 148, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "[USER_HOME]\AppData\Local\Python\pythoncore-3.14-64\Lib\socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 10013] 以一种访问权限不允许的方式做了一个访问套接字的尝试。

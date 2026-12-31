@@ -1,0 +1,2 @@
+d0e75fb36cd6d42e78e8c8784aac1249a9da95ef33bca9549752b49823d6ad8f  ASTRA-0.1.0-rc4-win-x64.zip
+63630e63163487396444ddb2c4f496bce470dac8da1fbbccb72ec71e93076aaa  ASTRA-0.1.0-rc4-win-x64-Setup.exe
