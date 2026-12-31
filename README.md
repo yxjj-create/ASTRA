@@ -25,4 +25,4 @@ RC4 面向 Windows 10/11 x64。[Releases](../../releases) 提供安装版、便�
 
 [制作日志](development-logs/) 收录运行、构建、发布验证与交付记录；部分本机路径和会话标识已脱敏。
 
-软件本体通过 Release 提供。
+软件本体通过 Release 提供；本仓库目前主要收录项目介绍与制作日志，源码尚未发布。Release 自动生成的 Source code 是标签快照，不是安装包。
