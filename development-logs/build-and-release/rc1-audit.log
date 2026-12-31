@@ -1,0 +1,71 @@
+test_http (test_sky.SkyTests.test_http) ... ok
+test_lucky (test_sky.SkyTests.test_lucky) ... ok
+test_ser (test_sky.SkyTests.test_ser) ... ok
+test_single (test_sky.SkyTests.test_single) ... ok
+test_sky (test_sky.SkyTests.test_sky) ... ok
+test_trails_comet (test_sky.SkyTests.test_trails_comet) ... ok
+test_video (test_sky.SkyTests.test_video) ... ok
+test_interloper (test_sky_comet_clean.CometClean.test_interloper) ... ok
+test_tail (test_sky_comet_clean.CometClean.test_tail) ... ok
+test_cancel (test_sky_cuda.RawTrails.test_cancel) ... ok
+test_cuda (test_sky_cuda.RawTrails.test_cuda) ... ok
+test_fallback (test_sky_cuda.RawTrails.test_fallback) ... ok
+test_horizon (test_sky_night.NightSky.test_horizon) ... ok
+test_long_sequence (test_sky_night.NightSky.test_long_sequence) ... ok
+test_manual_rejection_recomputes (test_sky_night.NightSky.test_manual_rejection_recomputes) ... ok
+test_masked_sky_calibration (test_sky_night.NightSky.test_masked_sky_calibration) ... ok
+test_settings (test_sky_night.NightSky.test_settings) ... ok
+test_votes (test_sky_night.NightSky.test_votes) ... ok
+test_paint (test_sky_precision.Precision.test_paint) ... ok
+test_sky_coords (test_sky_precision.Precision.test_sky_coords) ... ok
+test_wcs_stack (test_sky_precision.Precision.test_wcs_stack) ... ok
+test_astra_select_v3_and_clean_provider (test_sky_pro.SkyProTests.test_astra_select_v3_and_clean_provider) ... ok
+test_atrous_wavelet_sharpens_without_ringing (test_sky_pro.SkyProTests.test_atrous_wavelet_sharpens_without_ringing) ... ok
+test_milkyway_ground_freeze_denoise_and_lp_removal (test_sky_pro.SkyProTests.test_milkyway_ground_freeze_denoise_and_lp_removal) ... ok
+test_multi_ap_and_drizzle_end_to_end (test_sky_pro.SkyProTests.test_multi_ap_and_drizzle_end_to_end) ... ok
+test_planet_preset_rotation (test_sky_pro.SkyProTests.test_planet_preset_rotation) ... ok
+test_smart_meteor_strobe_rejection_and_radiant_convergence (test_sky_pro.SkyProTests.test_smart_meteor_strobe_rejection_and_radiant_convergence) ... ok
+test_star_trails_pro_modes_and_plane_rejection (test_sky_pro.SkyProTests.test_star_trails_pro_modes_and_plane_rejection) ... ok
+test_subpixel_rgb_align_recovers_dispersion (test_sky_pro.SkyProTests.test_subpixel_rgb_align_recovers_dispersion) ... ok
+test_bad_paths (test_sky_research.ResearchTests.test_bad_paths) ... ok
+test_branched_tail (test_sky_research.ResearchTests.test_branched_tail) ... ok
+test_close_disk (test_sky_research.ResearchTests.test_close_disk) ... ok
+test_comet (test_sky_research.ResearchTests.test_comet) ... ok
+test_dual_comet (test_sky_research.ResearchTests.test_dual_comet) ... ok
+test_filtered_stack (test_sky_research.ResearchTests.test_filtered_stack) ... ok
+test_horizon (test_sky_research.ResearchTests.test_horizon) ... ok
+test_horizon_fallback (test_sky_research.ResearchTests.test_horizon_fallback) ... ok
+test_mosaic (test_sky_research.ResearchTests.test_mosaic) ... ok
+test_moving_tail (test_sky_research.ResearchTests.test_moving_tail) ... ok
+test_review_versions (test_sky_research.ResearchTests.test_review_versions) ... ok
+test_rotating_surface (test_sky_research.ResearchTests.test_rotating_surface) ... ok
+test_segment (test_sky_research.ResearchTests.test_segment) ... ok
+test_settings (test_sky_research.ResearchTests.test_settings) ... ok
+test_tail (test_sky_research.ResearchTests.test_tail) ... ok
+test_tail_proposals (test_sky_research.ResearchTests.test_tail_proposals) ... ok
+test_tilt (test_sky_research.ResearchTests.test_tilt) ... ok
+test_tiny_nucleus (test_sky_research.ResearchTests.test_tiny_nucleus) ... ok
+test_tracks (test_sky_research.ResearchTests.test_tracks) ... ok
+test_color_noise (test_sky_seeing.Seeing.test_color_noise) ... ok
+test_noise_ranking (test_sky_seeing.Seeing.test_noise_ranking) ... ok
+test_support_and_fractional_edges (test_sky_seeing.Seeing.test_support_and_fractional_edges) ... ok
+test_combined (test_sky_trails.Trails.test_combined) ... ok
+test_large_gaps (test_sky_trails.Trails.test_large_gaps) ... ok
+test_standard (test_sky_trails.Trails.test_standard) ... ok
+test_holdout_cannot_influence_fit (test_registration.Registration.test_holdout_cannot_influence_fit) ... ok
+test_recover_with_false_stars (test_registration.Registration.test_recover_with_false_stars) ... ok
+test_rejections (test_registration.Registration.test_rejections) ... ok
+[WORKSPACE]\ASTRA\research\training\runs\d05_cache\TEMP\ASTRA-release-[LOCAL_BUILD_ID]\ASTRA 0.1.0 RC1\backend\server.py
+  [Bench] AstraClean (DmlExecutionProvider) 256x256: 1163.8 ms
+test_clean_gpu_directml_provider (test_ai_trinity_local.AITrinityLocalTests.test_clean_gpu_directml_provider) ... ok
+  [Bench] AstraDeconv (deconv_m_l4.onnx) 256x256: 498.0 ms | FWHM 4.66 -> 2.50 px
+test_deconv_psf_estimation_and_sharpening (test_ai_trinity_local.AITrinityLocalTests.test_deconv_psf_estimation_and_sharpening) ... ok
+test_http_ai_service_endpoints (test_ai_trinity_local.AITrinityLocalTests.test_http_ai_service_endpoints) ... ok
+test_photometric_star_color_calibration (test_ai_trinity_local.AITrinityLocalTests.test_photometric_star_color_calibration) ... ok
+  [Bench] AstraStarless (starless_m_l4.onnx) 256x256: 76.4 ms
+test_starless_conservation_and_recombine (test_ai_trinity_local.AITrinityLocalTests.test_starless_conservation_and_recombine) ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 6.785s
+
+OK

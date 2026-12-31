@@ -1,0 +1,17 @@
+127.0.0.1 - - [30/Dec/2026 22:36:49] "GET / HTTP/1.1" 200 -
+{'available': True, 'provider': 'DmlExecutionProvider', 'model': 'clean_clean_pro_m_l4_s4217.onnx'}
+AstraSelect OK
+clean TIFF16 OK
+starless TIFF16 OK
+deconv TIFF16 OK
+spcc TIFF16 OK
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/vendor-react-BFils0vR.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/vendor-icons-_beBBUi9.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/index-Bk_fC361.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/vendor-virtual-TR3QxPoB.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/index-BVoO08Ci.css HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/LaunchSurface-6LxGt-aj.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /assets/ModalsAndToasts-LaJRFy_5.js HTTP/1.1" 200 -
+127.0.0.1 - - [30/Dec/2026 22:36:52] "GET /favicon.ico HTTP/1.1" 200 -
+PASS

@@ -1,0 +1,80 @@
+  [Bench] AstraClean (DmlExecutionProvider) 256x256: 412.4 ms
+  [Bench] AstraDeconv (deconv_M_smoke.onnx) 256x256: 575.1 ms | FWHM 4.66 -> 2.79 px
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:4556: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = shape
+  [Bench] AstraStarless (starless_M_smoke.onnx) 256x256: 69.2 ms
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:4556: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = shape
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:4556: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = shape
+import
+import
+import
+import
+Warnings ['flat_bias_fallback', 'incomplete_camera_metadata', 'temperature_unknown', 'verify_gain_electrons_per_dn']
+pipeline
+analysis
+calibration
+registration
+stack
+develop
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:8895: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = keyframe.shaped
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:8898: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = keyframe.shape
+Warnings ['flat_bias_fallback', 'incomplete_camera_metadata', 'small_stack', 'temperature_unknown', 'verify_gain_electrons_per_dn']
+pipeline
+analysis
+calibration
+registration
+stack
+develop
+import
+Warnings ['flat_bias_fallback', 'incomplete_camera_metadata', 'temperature_unknown', 'verify_gain_electrons_per_dn']
+pipeline
+analysis
+calibration
+registration
+stack
+develop
+Warnings ['flat_bias_fallback', 'incomplete_camera_metadata', 'small_stack', 'temperature_unknown', 'verify_gain_electrons_per_dn']
+pipeline
+analysis
+calibration
+registration
+stack
+develop
+File format not recognized.
+Analysis SDK: 3 selected lights, 180 seconds, manual reference preserved
+Calibration SDK: masters, selected lights and RGBA8 image preview passed
+Registration SDK: reference and 2 matched lights passed
+Stack SDK: integration, snapshot and binary preview passed
+Enhanced stack SDK: weights, CPU override, track count and snapshot passed
+Adaptive and 2x Drizzle SDK: stacks, dimensions and previews passed
+Develop SDK: history, failed fit rollback, exports, histograms and dual previews passed
+Project SDK: import, SSE replay, update, project overlay, reopen passed
+Pipeline SDK passed including SSE, audit, suggestions, history and reuse
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:8895: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = keyframe.shaped
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:8898: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = keyframe.shape
+[WORKSPACE]\ASTRA\backend\.venv\Lib\site-packages\tifffile\tifffile.py:4556: DeprecationWarning: Setting the shape on a NumPy array has been deprecated in NumPy 2.5.
+As an alternative, you can create a new view using np.reshape (with copy=False if needed).
+  result.shape = shape
+----------------------------------------------------------------------
+Ran 173 tests in 99.097s
+
+OK
+light_01.fits 640 480 ASTRA SIM 32
+z6ii-4160.NEF 6064 4040 NIKON Z 6_2 14
+z8-6617.NEF 8280 5520 NIKON Z 8 14
+light_01.fits median/max px: 0.01810743041509336 0.0522543386142864 bias: [-0.00025429 -0.00144418]
+light_02.fits median/max px: 0.018134120539065574 0.0509150269512278 bias: [0.00113594 0.00039123]
+light_03.fits median/max px: 0.017409890065727327 0.07097611600046802 bias: [-0.00240783  0.00322728]
